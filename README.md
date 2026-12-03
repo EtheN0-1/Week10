@@ -9,6 +9,7 @@ app.py               # the Streamlit app
 requirements.txt     # Python packages needed to run the app
 data/
   sales_data.csv     # the dataset
+  sensor_data.csv    
 ```
 
 ## Live app
